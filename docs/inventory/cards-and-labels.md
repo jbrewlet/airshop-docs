@@ -143,6 +143,13 @@ Bin labels are smaller than cards. Be more concise. For physical storage areas, 
 
 ---
 
+## Printing
+
+- **Bin and shelf labels** (2.125" × 1"): a DYMO LabelWriter works well. See [DYMO LabelWriter Setup](printer-setup-dymo.md).
+- **Kanban cards:** any standard printer. See [Printer Setup](printer-setup.md).
+
+---
+
 ## Testing Your Data
 
 1. **Cards:** Go to [Cards](https://airshop.work/cards) → queue items → preview

@@ -87,6 +87,8 @@ Peel the thermal label and fold it over the Edgeview lip so gauge length and SKU
 
 Longer walkthrough with video: [pdxcnc.com/blogs/a/tool-labels](https://pdxcnc.com/blogs/a/tool-labels).
 
+Printing on a DYMO LabelWriter? See [DYMO LabelWriter Setup](printer-setup-dymo.md). Other printers: [Printer Setup](printer-setup.md).
+
 ---
 
 ## Related

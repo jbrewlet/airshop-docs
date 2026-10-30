@@ -44,6 +44,13 @@ Tags can be printed in either **Horizontal** or **Portrait** orientation.
 ### Organization Defaults
 Administrators can set the default size and orientation for all tags in the organization under [**Settings**](https://airshop.work/settings/inventory-settings#location-tags) → **Inventory Settings**.
 
+## Printing
+
+- **Magnet tags:** print on any standard printer, then slide the printout into a vinyl envelope. Sizes match Label Magnets and Zoro envelopes.
+- **Tape option:** print location tape on a Brother tape printer. See [Brother Tape Printer Setup](printer-setup-brother.md).
+
+Other label types: [Printer Setup](printer-setup.md).
+
 ## QR Code Functionality
 
 Each Location Tag features a dynamic QR code. When scanned:

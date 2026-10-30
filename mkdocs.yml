@@ -107,6 +107,9 @@ nav:
     - Merging Locations: inventory/merging-locations.md
     - Cards & Bin Labels: inventory/cards-and-labels.md
     - CNC Tool Tags: inventory/tool-tags.md
+    - Printer Setup: inventory/printer-setup.md
+    - DYMO LabelWriter Setup: inventory/printer-setup-dymo.md
+    - Brother Tape Printer Setup: inventory/printer-setup-brother.md
     - QR Code Scanning: inventory/qr-code-scanning.md
     - URL Cleaning: inventory/url-cleaning.md
     - Inventory Export: inventory/inventory-export.md
