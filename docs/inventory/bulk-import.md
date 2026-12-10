@@ -1,7 +1,7 @@
 ---
 title: Bulk Import
 description: Import multiple AirShop inventory items from CSV or Excel. Format, required fields, and column mapping.
-keywords: [csv excel upload, column mapping, required fields, status values, sku duplicate]
+keywords: [csv excel upload, column mapping, required fields, status values, sku duplicate, bulk import permission]
 ---
 
 # Bulk Import Inventory Items
@@ -133,7 +133,7 @@ Laptop Stand,TS-001,ORDER_NOW,https://example.com/main.jpg,"https://example.com/
 
 ## Advanced Features
 
-- **Undo import:** Administrators can use "Undo" in [Import History](https://airshop.work/import) (or [Inventory Import](https://airshop.work/inventory/import)) to remove all products from a specific import
+- **Undo import:** People with bulk import access can use "Undo" in [Import History](https://airshop.work/import) (or [Inventory Import](https://airshop.work/inventory/import)) to remove all products from a specific import
 - **Cancel import:** Stop a long-running import anytime from the processing screen
 - **Vendor URL mapping:** If a column has URLs (e.g., mcmaster.com), you can map them to vendor names (e.g., McMaster-Carr) to avoid junk records. Vendor info can create [Sources](https://airshop.work/sources).
 - **Stocktake integration:** If a [stocktake](https://airshop.work/stocktake) is in progress, newly imported items are automatically added to the count list
@@ -174,6 +174,11 @@ Laptop Stand,TS-001,ORDER_NOW,https://example.com/main.jpg,"https://example.com/
 5. **Consistent formatting:** Use the same format for categories, units, and locations across all rows
 6. **Review errors:** If some rows fail, download the error report CSV to see what went wrong
 
-## Administrator Note
+## Permissions
 
-Bulk import and rollback are restricted to **Organization Administrators** only. See [Settings](https://airshop.work/settings) for organization management.
+Bulk import and undo are available to organization admins and to anyone given the **Bulk import** permission. An admin can turn that on for a role or for one person.
+
+- Role: [Users → Roles](https://airshop.work/settings/users/roles), edit the role, then enable **Can bulk import inventory, customers, and organizations?** under Imports
+- Person: [Users](https://airshop.work/settings/users), open the person, then turn on **Bulk import**
+
+They do not need to be the organization admin. See [Users](https://airshop.work/settings/users) for role and user management.

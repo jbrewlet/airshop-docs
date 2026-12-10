@@ -1,7 +1,7 @@
 ---
 title: Bulk Import Organizations
 description: Import customer organizations from CSV or Excel. Required fields, template, and column mapping.
-keywords: [organizations import, csv, customer organizations, bulk import organizations]
+keywords: [organizations import, csv, customer organizations, bulk import organizations, bulk import permission]
 ---
 
 # Bulk Import Organizations
@@ -63,3 +63,12 @@ Download `airshop-organizations-import-template.csv` from the Import Organizatio
 - Import organizations **before** customers so customers can be linked by organization name
 - Use consistent organization names if you plan to link customers later
 - **QuickBooks / combined addresses:** If your export has a single address column (e.g. "123 Main St, Dallas, TX 75201"), map it to Street Address. AirShop automatically splits it into Street, City, State, and Postal Code.
+
+## Permissions
+
+Bulk import is available to organization admins and to anyone given the **Bulk import** permission. An admin can turn that on for a role or for one person.
+
+- Role: [Users → Roles](https://airshop.work/settings/users/roles), edit the role, then enable **Can bulk import inventory, customers, and organizations?** under Imports
+- Person: [Users](https://airshop.work/settings/users), open the person, then turn on **Bulk import**
+
+They do not need to be the organization admin. See [Users](https://airshop.work/settings/users) for role and user management.

@@ -10,9 +10,19 @@ The **Files** page lists every file your organization has received (customer upl
 
 [Open Files](https://www.airshop.work/files){ target="_blank" rel="noopener noreferrer" }
 
-Use the **Inquiries → Files** tab (same bar as Inquiries, Customers, and Organizations).
+Use the **Inquiries → Files** tab (same bar as Inquiries, Customers, and Organizations). You can also jump here from the main nav under **Inquiries → Files**.
 
 ![Files grid with detail drawer showing a STEP preview, linked ticket and inquiry, and Open in Fusion](../assets/files-drawer.png){ .screenshot }
+
+## Create upload links
+
+Staff mint customer upload links from three places. See [Customer upload links](../setup/customer-uploads.md) for the full walkthrough.
+
+| Where | How |
+|-------|-----|
+| Help Scout sidebar | **Customer upload link** on the conversation |
+| Inquiry drawer | **Customer upload link** accordion on an open inquiry |
+| Customer record | **Upload link** on [Inquiries → Customers](https://www.airshop.work/inquiries/customers) |
 
 ## What's in the grid
 
@@ -34,6 +44,7 @@ The drawer is your quick look at one file without leaving the grid.
 
 - **View**: open the full-screen viewer (images, PDF, and 3D models)
 - **Download**: save a copy
+- **Delete**: remove the file from AirShop (customer uploads and inquiry attachments; requires inquiry edit permission)
 - **Open in Fusion**: launch STEP, IGES, or STL in Autodesk Fusion (see [Open in Fusion](../open-fusion.md))
 
 **Details**
@@ -53,7 +64,9 @@ Files on this page include:
 - **Inquiry form attachments**: files customers attach when submitting an inquiry form.
 - **Staff inquiry uploads**: files your team adds on an inquiry's Attachments section.
 
-All of these also appear on the linked inquiry under **Attachments** when an inquiry exists.
+All of these also appear on the linked inquiry under **Attachments** when an inquiry exists. Customer uploads show timing labels in the drawer (for example, uploaded before the inquiry was created).
+
+While you are signed in, a new customer upload triggers an upper-right snackbar. Click it to open the linked inquiry.
 
 ## Help Scout sidebar and notes
 

@@ -101,6 +101,8 @@ From the AirShop sidebar on a conversation:
 
 The conversation reuses that URL until it expires or you reset it. Uploads appear as thumbs in the sidebar (photos preview; other files show the extension, e.g. PDF). Click a thumb to open the file in AirShop at [Files](https://www.airshop.work/files). AirShop can also post an internal thread note when a file arrives. That needs your Help Scout API key saved in AirShop.
 
+You can also mint upload links inside AirShop (inquiry drawer or **Inquiries → Customers**) without opening Help Scout. When the inquiry is linked to this conversation, both surfaces reuse the same URL.
+
 Full walkthrough: [Customer upload links](customer-uploads.md). Browse all org files: [Files](../guides/files.md).
 
 ## Troubleshooting

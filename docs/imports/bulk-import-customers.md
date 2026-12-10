@@ -1,7 +1,7 @@
 ---
 title: Bulk Import Customers
 description: Import customers from CSV or Excel. Required fields, template, and organization linking.
-keywords: [customers import, csv, contacts import, bulk import customers]
+keywords: [customers import, csv, contacts import, bulk import customers, bulk import permission]
 ---
 
 # Bulk Import Customers
@@ -69,3 +69,12 @@ Download `airshop-customers-import-template.csv` from the Import Customers modal
 
 - Import organizations before customers
 - Use exact organization names from your organizations list when linking
+
+## Permissions
+
+Bulk import is available to organization admins and to anyone given the **Bulk import** permission. An admin can turn that on for a role or for one person.
+
+- Role: [Users → Roles](https://airshop.work/settings/users/roles), edit the role, then enable **Can bulk import inventory, customers, and organizations?** under Imports
+- Person: [Users](https://airshop.work/settings/users), open the person, then turn on **Bulk import**
+
+They do not need to be the organization admin. See [Users](https://airshop.work/settings/users) for role and user management.

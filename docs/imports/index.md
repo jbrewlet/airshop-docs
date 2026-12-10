@@ -1,7 +1,7 @@
 ---
 title: Bulk Imports
 description: Import organizations, customers, and inventory from CSV or Excel. Use the Import hub for all bulk import types.
-keywords: [bulk import, csv import, organizations, customers, inventory, import data, templates]
+keywords: [bulk import, csv import, organizations, customers, inventory, import data, templates, bulk import permission]
 ---
 
 # Bulk Imports
@@ -75,6 +75,11 @@ See [Inventory Export](../inventory/inventory-export.md) for details.
 
 ---
 
-## Administrator Only
+## Permissions
 
-All bulk imports and exports are restricted to **Organization Administrators**. See [Settings](https://airshop.work/settings) for organization management.
+Bulk import is available to organization admins and to anyone given the **Bulk import** permission. An admin can turn that on for a role or for one person.
+
+- Role: [Users → Roles](https://airshop.work/settings/users/roles), edit the role, then enable **Can bulk import inventory, customers, and organizations?** under Imports
+- Person: [Users](https://airshop.work/settings/users), open the person, then turn on **Bulk import**
+
+Inventory export stays limited to organization admins. See [Inventory Export](../inventory/inventory-export.md).

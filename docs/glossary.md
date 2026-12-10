@@ -60,7 +60,7 @@ See [Cards & Bin Labels](inventory/cards-and-labels.md), [QR Code Scanning](inve
 
 ## Bulk import
 
-Add or update many records at once by uploading a spreadsheet. Import organizations, customers, or inventory from Settings → Import Data.
+Add or update many records at once by uploading a spreadsheet. Import organizations, customers, or inventory from Settings → Import Data. Organization admins can import. Other people can import if they have the Bulk import permission.
 
 See [Bulk Imports](imports/index.md). [Open Imports page](https://airshop.work/import)
 
@@ -196,7 +196,7 @@ See [Bulk Import](inventory/bulk-import.md). [Open Items](https://airshop.work/i
 
 ## Organization
 
-Your company or team's AirShop account. Admins manage settings and who can export or import.
+Your company or team's AirShop account. Admins manage settings and who can export. They can also grant bulk import to a role or a person.
 
 See [Bulk Import](inventory/bulk-import.md). [Open Organization Settings](https://airshop.work/settings/organization-settings)
 
@@ -204,7 +204,7 @@ See [Bulk Import](inventory/bulk-import.md). [Open Organization Settings](https:
 
 ## Organization Administrator
 
-A person who can manage settings, subscription, imports, and exports for the organization. Only admins can access the Subscription page and Import Data.
+A person who can manage settings, subscription, and exports for the organization. Only admins can access the Subscription page. Admins can also import, and they can give the Bulk import permission to others.
 
 See [Subscription](setup/subscription.md), [Bulk Imports](imports/index.md). [Open Settings](https://airshop.work/settings)
 

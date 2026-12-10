@@ -6,16 +6,36 @@ keywords: [upload, helpscout, qr, customer files, attachments]
 
 # Customer upload links
 
-Send a customer a one-time page to drop files — photos, video, CAD, PDFs. They do not need an AirShop account. Files land on the linked inquiry in AirShop.
+Send a customer a one-time page to drop files: photos, video, CAD, PDFs. They do not need an AirShop account. Files land on the linked inquiry in AirShop when one exists, and always appear on [Files](../guides/files.md).
 
-Most shops send the link from the **Help Scout** sidebar. You can also open a full preview at [Settings → Integrations → Help Scout](https://www.airshop.work/settings/integrations/helpscout).
+## Where to create a link
 
-## How it works
+| Where | Path | Best for |
+|-------|------|----------|
+| **Help Scout sidebar** | Open a conversation → AirShop app → **Customer upload link** | Email threads already in Help Scout |
+| **Inquiry drawer** | [Inquiries](https://www.airshop.work/inquiries) → open an inquiry → **Customer upload link** accordion | Text, email, or chat outside Help Scout |
+| **Customer record** | [Inquiries → Customers](https://www.airshop.work/inquiries/customers) → open a customer → **Upload link** | One link for that contact across jobs |
+
+Help Scout and AirShop use the same copy buttons: **Copy link** (intro + URL) and **Copy link + QR** (adds a scannable QR image). Paste into your reply, text, or email.
+
+When an inquiry is tied to a Help Scout conversation, the sidebar and the inquiry drawer reuse the **same active URL** until it expires or you reset it.
+
+Upload links are disabled on inquiries marked **Lost**, **Declined**, **Finished**, or **Bad fit**.
+
+Preview the customer page and edit intro copy, expiry, and branding at [Settings → Integrations → Help Scout](https://www.airshop.work/settings/integrations/helpscout) under **Customer upload links**.
+
+## Help Scout flow
 
 1. In Help Scout, open a conversation. The AirShop sidebar shows **Customer upload link**.
 2. Associate the link with **Ticket (this one)**, a quote, or an inventory item.
 3. Click **Generate link**. That conversation keeps the same URL until it expires or you reset it.
 4. Copy into your reply, send. Customer uploads. You see thumbs in the sidebar and (when the Help Scout API key is saved) an internal note in the thread.
+
+## AirShop flow (no Help Scout required)
+
+**From an inquiry:** open the inquiry drawer and expand **Customer upload link**. Copy the link or link + QR, then send it however you reach the customer.
+
+**From a customer:** open their record under **Inquiries → Customers** and click **Upload link**. Uploads attach to their newest open inquiry when one exists (otherwise they still appear on **Files** and in inquiry **Attachments** once linked).
 
 ## Copy into the Help Scout thread
 
@@ -71,13 +91,17 @@ Accepted types: photos, video, PDF/Word, and common CAD (STEP, STL, DWG, DXF, an
 
 When a file finishes, AirShop posts an **internal note** (not a customer reply): filename, size, and a staff view link. That needs a Help Scout **Mailbox API key** in AirShop settings. “Enable note sync” is the other direction (Help Scout notes → AirShop) and does not create these upload notes.
 
-**AirShop**
+**AirShop inquiry**
 
-Files also show on the linked inquiry under **Attachments**.
+Customer uploads also list under **Attachments** in the inquiry drawer, with timing labels (for example, before or after the inquiry was created). Staff can delete a customer upload or inquiry attachment from the file menu there.
+
+**In-app notification**
+
+When a customer finishes an upload, AirShop shows an upper-right snackbar while you are signed in. Click it to open the inquiry. You do not need to refresh the page.
 
 **Files page**
 
-Open [Inquiries → Files](https://www.airshop.work/files) to browse every customer upload, inquiry form attachment, and staff upload in one grid. Click a row to open the detail drawer: preview, download, **Open in Fusion**, and links to the ticket or inquiry. Full walkthrough: [Files](../guides/files.md).
+Open [Inquiries → Files](https://www.airshop.work/files) to browse every customer upload, inquiry form attachment, and staff upload in one grid. Click a row to open the detail drawer: preview, download, **Open in Fusion**, delete, and links to the ticket or inquiry. Full walkthrough: [Files](../guides/files.md).
 
 Help Scout internal notes and sidebar thumbs open `/files/{fileId}`. Legacy `/uploads/` links redirect there too.
 
